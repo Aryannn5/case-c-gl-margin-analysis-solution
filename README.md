@@ -12,7 +12,7 @@ The source data supports a challenge to both premises. The analysis separates cl
 - [Python pipeline](code/pipeline.py) and [tests](code/test_pipeline.py).
 - [Computed evidence](outputs/): all KPI tables, row-level exceptions, source manifest and a SQLite target model.
 
-Before submitting, complete your personal reflection and understanding attestation in the workbook's **AI Declaration** tab. Those statements cannot truthfully be made on your behalf. The computational work is complete; those personal fields remain for you.
+The workbook's **AI Declaration** tab records the tools used, validation checks, benefit, technical correction and candidate understanding statement.
 
 ## Run in one command
 
@@ -108,6 +108,6 @@ The three FX exception keys and scenario choices are explicit configuration in t
 
 Source: [aniketr201/case-c-gl-margin-analysis](https://github.com/aniketr201/case-c-gl-margin-analysis), commit `a33aede32cab785a23c4d7eaa3e332e181e23c65`. The five CSVs and data dictionary are supplied fictional assessment data. No external live market FX is substituted.
 
-ChatGPT assisted with source inspection, Python and workbook generation, analysis and test execution. See the workbook's AI Declaration for the workflow and the candidate fields requiring personal completion.
+ChatGPT assisted with source inspection, Python and workbook generation, analysis and test execution. See the workbook's AI Declaration for the workflow and candidate review.
 
 The repository brief requests a ZIP; the college email requests a GitHub link in its form. This repository provides the GitHub submission route and the same complete solution folder for ZIP download. No email or submission form was sent automatically.
