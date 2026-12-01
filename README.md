@@ -9,7 +9,6 @@ The source data supports a challenge to both premises. The analysis separates cl
 
 - [Results workbook](Case_C_Results.xlsx): recommendation, required KPIs, charts, quality issues and AI declaration.
 - [Controller recommendation](outputs/controller_recommendation.txt): one screen, five supporting numbers.
-- [Detailed findings and interview guide](SOLUTION_AND_INTERVIEW.md).
 - [Python pipeline](code/pipeline.py) and [tests](code/test_pipeline.py).
 - [Computed evidence](outputs/): all KPI tables, row-level exceptions, source manifest and a SQLite target model.
 
