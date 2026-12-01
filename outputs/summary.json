@@ -1,0 +1,24 @@
+{
+  "source_commit": "a33aede32cab785a23c4d7eaa3e332e181e23c65",
+  "raw_lines": 11239,
+  "canonical_lines": 11229,
+  "duplicate_copies": 10,
+  "journals": 3929,
+  "company_periods": 60,
+  "large_imbalances": 4,
+  "rounding_journals": 519,
+  "late_journals": 56,
+  "manual_journals": 401,
+  "eg_april_revenue_using_bad_fx": 23346804790.16,
+  "eg_april_revenue_reciprocal_scenario": 27008351.39,
+  "emobility_gm_pct": [
+    24.327509947801175,
+    23.339040673186467,
+    21.36467449091205,
+    23.246740938509312,
+    25.16308251943073,
+    26.70500459054397
+  ],
+  "strict_fx_pending_segment_months": 4,
+  "limitations": "Scenario rates require Treasury approval. Unmapped accounts remain outside classified margin. GL alone cannot identify price/volume/mix causes."
+}

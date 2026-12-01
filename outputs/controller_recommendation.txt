@@ -1,0 +1,9 @@
+To: Corporate Controller
+
+NO-GO on announcing record Electrical Global revenue.
+MODIFY the eMobility pricing review into a margin and commercial diagnostic.
+Release affected USD results only after FX and account exceptions are resolved.
+
+Under an explicit reciprocal-FX scenario, April Electrical Global external revenue is $27.01m. This is an estimate pending Treasury confirmation, not an approved restatement. eMobility margin moves from 24.33% in January to 21.36% in March, then recovers to 26.71% in June. The supplied GL does not establish a pricing cause. 4 journals exceed the disclosed rounding tolerance and require source-led investigation.
+
+Treasury: validate the suspect, conflicting and missing FX rates before republishing. Entity controllers: investigate the journal exceptions and unmapped bank debits. FP&A and commercial finance: review invoice prices, quantities, product mix and unit costs before changing prices. Data Engineering: enforce unique joins, source-row reconciliation and close exception reporting.

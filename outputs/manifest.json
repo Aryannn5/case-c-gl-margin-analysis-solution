@@ -1,0 +1,24 @@
+{
+  "commit": "a33aede32cab785a23c4d7eaa3e332e181e23c65",
+  "sha256": {
+    "chart_of_accounts.csv": "a684e33e0eb79d9896665c0626fea565c123eb896562131090e51bde9adbe2b1",
+    "company_codes.csv": "fbc7587da83c60441669a8790635a62bd3e0555ecbd5d99ef7792eaac4a7b31e",
+    "cost_centers.csv": "fb5bc29c9311e0e897346158314c8b1188fbba2a090e2309bcf3532693f42396",
+    "fx_rates.csv": "27ed890cb2b497cbb1ea28aa4553ca4ed6318c4f47e101c9099977dac81e3b41",
+    "gl_journal_lines.csv": "dcdeb5c693fd0ae9ae544c3505b21fbd769c7506816d6839c38476844ffc9826"
+  },
+  "row_counts": {
+    "fact_gl_lines": 11229,
+    "fact_journals": 3929,
+    "monthly_trial_balance": 60,
+    "gross_margin": 30,
+    "close_quality": 6,
+    "dq_issues": 1141,
+    "dq_summary": 18,
+    "duplicate_lines": 10,
+    "fx_review": 48,
+    "dim_accounts": 30,
+    "dim_companies": 10,
+    "dim_cost_centers": 60
+  }
+}

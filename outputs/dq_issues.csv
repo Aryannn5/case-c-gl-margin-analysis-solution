@@ -1,0 +1,1142 @@
+source_row,journal_id,line_no,company_code,fiscal_period,issue,treatment
+15,JEBR012026000284,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+18,JEIE012026000138,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+23,JEIN012026000259,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+51,JEBR012026000296,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+71,JEIN012026000224,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+78,JEBR012026000283,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+117,JEBR012026000302,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+120,JEIE012026000143,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+128,JEBR012026000282,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+129,JEDE012026000161,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+156,JEDE012026000155,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+159,JEBR012026000283,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+168,JEIN012026000198,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+191,JEIN012026000030,1,IN01,2026-01,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+203,JEIN012026000208,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+213,JEIN012026000250,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+218,JEBR012026000317,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+230,JEMX012026000278,4,MX01,2026-05,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+230,JEMX012026000278,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+231,JEIE012026000148,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+239,JEBR012026000309,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+255,JECN012026000367,1,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+261,JEBR012026000319,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+278,JEMX012026000212,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+341,JEBR012026000308,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+346,JEDE012026000172,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+364,JEDE012026000148,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+369,JEIN012026000210,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+371,JEDE012026000184,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+378,JEDE012026000188,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+386,JEIE012026000362,2,IE01,2026-06,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+404,JEDE012026000157,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+409,JEBR012026000285,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+410,JEUS012026000339,3,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+415,JEUS012026000284,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+426,JEIE012026000143,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+437,JEIE012026000149,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+441,JEIN012026000225,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+445,JEBR012026000271,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+474,JEIN012026000219,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+477,JEIN012026000201,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+485,JEIN012026000240,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+488,JEIE012026000167,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+502,JEIE012026000198,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+543,JEDE012026000137,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+553,JEBR012026000284,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+558,JEBR012026000317,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+583,JEMX012026000272,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+600,JEMX012026000282,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+611,JEUS012026000207,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+613,JEBR012026000256,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+614,JEDE012026000180,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+622,JEMX012026000214,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+637,JEIN012026000231,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+646,JEIN012026000205,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+673,JEMX012026000224,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+684,JEIN012026000238,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+704,JEIE012026000143,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+707,JEUS012026000286,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+716,JEIE012026000177,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+722,JEDE012026000158,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+729,JEUS012026000223,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+748,JEDE012026000150,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+760,JEIN012026000199,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+780,JEMX012026000224,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+796,JEBR012026000274,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+806,JEUS012026000273,5,US01,2026-05,NEGATIVE_SIDE,"Move to opposite side, preserve signed amount"
+808,JEDE012026000134,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+812,JEIE012026000159,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+824,JEDE012026000119,1,DE01,2026-02,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+837,JEMX012026000206,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+847,JEIE012026000167,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+849,JEDE012026000142,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+852,JEUS012026000249,1,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+870,JEMX012026000218,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+875,JEDE012026000130,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+880,JEMX012026000230,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+903,JEIN012026000233,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+916,JEIN012026000214,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+935,JEIE012026000139,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+952,JEUS012026000278,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+954,JEDE012026000130,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+966,JEDE012026000140,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+977,JEMX012026000296,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+981,JEDE012026000286,5,DE01,2026-05,NEGATIVE_SIDE,"Move to opposite side, preserve signed amount"
+991,JEMX012026000230,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+996,JEIN012026000217,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1000,JEDE012026000229,1,DE01,2026-04,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+1000,JEDE012026000229,1,DE01,2026-04,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+1041,JEMX012026000212,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1051,JEMX012026000348,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1052,JEBR012026000287,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1061,JEDE012026000144,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1076,JEIE012026000139,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1100,JEIE012026000147,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1104,JEBR012026000004,5,BR01,2026-01,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+1124,JEIE012026000157,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1130,JEIN012026000211,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1132,JEIN012026000249,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1147,JEIE012026000163,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1151,JEIN012026000256,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1172,JEBR012026000307,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1182,JEBR012026000263,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1184,JEUS012026000367,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1206,JEDE012026000176,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1236,JEBR012026000286,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1245,JEMX012026000210,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1247,JEIE012026000142,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1250,JECN012026000235,2,CN01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1268,JEBR012026000292,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1271,JEBR012026000269,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1298,JEDE012026000174,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1309,JEIN012026000221,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1322,JEIN012026000222,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1331,JEMX012026000274,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1334,JEIN012026000213,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1342,JECN012026000384,1,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1343,JEDE012026000150,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1344,JEDE012026000156,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1354,JEDE012026000178,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1355,JEMX012026000284,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1357,JEDE012026000135,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1373,JEBR012026000280,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1389,JEIN012026000258,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1436,JEMX012026000338,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1460,JEDE012026000190,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1465,JEMX012026000204,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1485,JEDE012026000132,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1493,JEMX012026000206,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1507,JEMX012026000334,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1526,JEBR012026000304,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1536,JEMX012026000270,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1540,JEIE012026000160,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1552,JEMX012026000290,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1565,JEDE012026000139,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1576,JEMX012026000222,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1584,JEMX012026000208,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1589,JEIE012026000138,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1590,JEDE012026000147,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1592,JEMX012026000284,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1604,JEIN012026000209,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1609,JEIN012026000253,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1623,JEUS012026000288,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1657,JEMX012026000212,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1673,JEIE012026000166,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1692,JEMX012026000280,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1693,JEBR012026000315,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1697,JECN012026000319,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1700,JEUS012026000284,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1702,JEIE012026000161,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1725,JEDE012026000159,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1744,JEUS012026000247,1,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1748,JEBR012026000273,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1766,JEMX012026000354,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1773,JEDE012026000140,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1781,JEMX012026000214,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1789,JEMX012026000270,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1791,JEDE012026000149,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1800,JEIN012026000199,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1821,JEIE012026000179,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1826,JEBR012026000267,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1852,JEDE012026000138,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1868,JEMX012026000210,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1872,JEIE012026000153,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1876,JEDE012026000149,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1885,JEDE012026000154,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1899,JEBR012026000310,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1901,JEIN012026000226,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1905,JEIE012026000135,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1907,JEIE012026000188,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1926,JEDE012026000141,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1934,JEBR012026000275,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1952,JEIE012026000191,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+1954,JEUS012026000372,3,US01,2026-06,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+1963,JEBR012026000270,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+1965,JEMX012026000204,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1966,JECN012026000385,1,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1968,JEMX012026000352,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+1978,JEIN012026000231,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+1992,JEMX012026000402,1,MX01,2026-04,UNMAPPED_ACCOUNT,Keep in trial balance and close counts; disclose outside classified margin
+1992,JEMX012026000402,1,MX01,2026-04,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+2000,JEBR012026000289,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2004,JEIE012026000156,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2013,JEBR012026000320,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2019,JEBR012026000269,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2038,JEMX012026000340,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2045,JEIE012026000158,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2053,JEBR012026000318,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2067,JEUS022026000053,2,US02,2026-01,NEGATIVE_SIDE,"Move to opposite side, preserve signed amount"
+2068,JEMX012026000206,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2088,JECN012026000303,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2099,JEMX012026000362,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2103,JEBR012026000272,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2104,JEDE012026000181,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2113,JEIE012026000176,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2123,JEDE012026000192,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2124,JEIE012026000175,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2134,JEMX012026000282,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2153,JEIE012026000145,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2160,JEBR012026000316,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2168,JEIE012026000151,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2173,JEIN012026000262,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2185,JEUS012026000337,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2186,JECN012026000401,1,CN01,2026-02,UNMAPPED_ACCOUNT,Keep in trial balance and close counts; disclose outside classified margin
+2186,JECN012026000401,1,CN01,2026-02,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+2203,JEIN012026000221,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2204,JEDE012026000138,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2219,JEUS012026000292,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2225,JEBR012026000257,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2228,JEBR012026000274,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2235,JEBR012026000270,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2238,JEBR012026000309,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2240,JEBR012026000311,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2252,JECN012026000377,1,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2260,JEIE012026000195,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2268,JEMX012026000204,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2302,JEDE012026000190,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2306,JEMX012026000292,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2318,JEIN012026000223,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2321,JEGB012026000033,3,GB01,2026-01,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+2345,JEMX012026000360,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2348,JEUS012026000231,3,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2351,JEIE012026000159,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2355,JEDE012026000163,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2356,JEDE012026000152,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2360,JEBR012026000355,2,BR01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2377,JEBR012026000259,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2378,JEDE012026000161,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2383,JEBR012026000281,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2389,JEIN012026000250,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2419,JEIE012026000168,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2431,JEMX012026000354,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2448,JEDE012026000183,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2450,JEMX012026000360,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2457,JEUS012026000345,3,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2464,JEBR012026000281,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2494,JEMX012026000216,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2500,JEBR012026000273,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2512,JEBR012026000262,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2514,JEBR012026000305,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2527,JEMX012026000340,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2544,JEBR012026000269,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2549,JEBR012026000315,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2555,JEMX012026000222,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2562,JEBR012026000275,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2567,JEDE012026000176,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2586,JEBR012026000355,1,BR01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2597,JEIN012026000261,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2602,JEDE012026000131,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2606,JEMX012026000274,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2618,JECN012026000248,1,CN01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2637,JEMX012026000362,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2647,JEIE012026000157,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2652,JEDE012026000136,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2659,JEDE012026000145,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2671,JEIN012026000260,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2700,JEIE012026000156,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2717,JEIE012026000164,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2735,JEIN012026000227,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2746,JEMX012026000352,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2768,JEBR012026000270,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2777,JEBR012026000281,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2789,JEBR012026000236,1,BR01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2794,JEDE012026000130,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2807,JEBR012026000290,1,BR01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2807,JEBR012026000290,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2810,JEBR012026000280,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2813,JEMX012026000207,1,MX01,2026-04,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+2846,JEBR012026000283,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2858,JEUS012026000361,3,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2882,JEIN012026000206,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2883,JEIN012026000228,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+2885,JEBR012026000298,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+2944,JEBR012026000241,2,BR01,2026-04,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+2944,JEBR012026000241,2,BR01,2026-04,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+2955,JEDE012026000139,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2965,JEIE012026000163,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+2986,JEMX012026000350,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+2995,JEUS012026000174,1,US01,2026-03,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+3003,JEMX012026000286,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3015,JEBR012026000303,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3016,JEDE012026000140,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3018,JEIN012026000205,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3020,JEIN012026000203,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3022,JEIN012026000261,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3038,JEIN012026000257,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3041,JEUS012026000355,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3072,JEUS012026000221,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3076,JEIN012026000208,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3078,JEIE012026000171,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3086,JEBR012026000273,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3107,JEBR012026000277,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3111,JEBR012026000279,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3121,JEUS012026000283,5,US01,2026-05,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+3121,JEUS012026000283,5,US01,2026-05,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+3139,JEIN012026000214,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3146,JEDE012026000143,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3148,JEBR012026000281,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3153,JEMX012026000294,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3158,JEBR012026000279,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3159,JEBR012026000266,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3184,JEIE012026000169,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3192,JEDE012026000160,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3217,JEMX012026000202,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3222,JEIN012026000253,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3227,JEUS012026000355,3,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3232,JEIE012026000141,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3242,JEIN012026000227,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3249,JEDE012026000138,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3251,JEUS012026000349,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3253,JEIE012026000194,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3256,JEDE012026000131,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3265,JEMX012026000280,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3291,JEDE012026000155,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3292,JEBR012026000264,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3311,JEIE012026000141,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3323,JEUS012026000365,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3352,JEBR012026000318,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3375,JEIN012026000207,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3393,JEIN012026000209,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3412,JEIN012026000215,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3443,JEDE012026000150,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3474,JEMX012026000228,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3494,JEIE012026000189,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3495,JEBR012026000300,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3497,JEBR012026000289,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3504,JEDE012026000132,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3507,JEMX012026000278,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3519,JEUS012026000276,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3521,JEUS012026000343,1,US01,2026-06,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+3531,JECN012026000196,1,CN01,2026-03,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+3540,JEIN012026000292,3,IN01,2026-05,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+3540,JEIN012026000292,3,IN01,2026-05,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+3549,JEMX012026000360,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3561,JEBR012026000263,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3572,JEDE012026000193,2,DE01,2026-04,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+3572,JEDE012026000193,2,DE01,2026-04,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+3586,JEDE012026000169,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3599,JEUS012026000272,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3602,JEIE012026000149,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3606,JEBR012026000294,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3619,JEBR012026000269,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3620,JECN012026000086,3,CN01,2026-02,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+3620,JECN012026000086,3,CN01,2026-02,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+3632,JEDE012026000182,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3635,JEUS012026000213,3,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3645,JECN012026000306,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3646,JEMX012026000222,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3652,JEUS012026000122,2,US01,2026-02,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+3654,JEUS012026000213,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3657,JEIE012026000143,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3662,JEIE012026000185,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3688,JEIN012026000198,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3692,JEUS012026000286,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3719,JEDE012026000146,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3723,JEBR012026000263,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3736,JEIE012026000197,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3738,JEBR012026000295,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3741,JEUS012026000347,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3750,JEIN012026000204,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3759,JEBR012026000261,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3763,JEIN012026000239,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3766,JEMX012026000296,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3767,JEIE012026000186,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3793,JEUS012026000302,1,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3803,JEIE012026000166,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3806,JEBR012026000256,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3808,JEMX012026000284,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3811,JEBR012026000312,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3821,JEIN012026000228,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3848,JEUS012026000343,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3862,JEIE012026000180,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3872,JEIE012026000010,2,IE01,2026-01,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+3884,JEMX012026000284,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3900,JEIE012026000170,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3922,JEMX012026000334,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3923,JEIE012026000159,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3927,JEIN012026000232,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3950,JEIN012026000216,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+3960,JEIE012026000157,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+3972,JEBR012026000271,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+3978,JEMX012026000336,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+3991,JEDE012026000351,2,DE01,2026-06,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+3991,JEDE012026000351,2,DE01,2026-06,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+4006,JEMX012026000206,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4012,JEIE012026000143,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4036,JEBR012026000279,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4052,JEMX012026000288,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4078,JEIN012026000244,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4081,JEMX012026000210,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4113,JEDE012026000133,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4132,JEDE012026000162,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4140,JEUS012026000353,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4146,JEBR012026000276,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4149,JEMX012026000276,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4154,JEMX012026000346,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4165,JEIN012026000255,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4175,JEIN012026000202,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4185,JEDE012026000159,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4187,JEDE012026000156,4,DE01,2026-03,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+4187,JEDE012026000156,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4194,JEDE012026000144,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4198,JEMX012026000278,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4201,JECA012026000081,3,CA01,2026-02,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+4207,JEUS012026000280,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4213,JEBR012026000268,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4215,JEMX012026000218,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4225,JEDE012026000156,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4232,JECA012026000225,1,CA01,2026-04,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+4233,JEIE012026000180,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4243,JEIN012026000227,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4262,JEDE012026000129,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4264,JEIN012026000221,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4269,JEIE012026000169,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4280,JEIN012026000200,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4301,JEUS012026000225,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4310,JECN012026000387,1,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4325,JEMX012026000220,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4342,JEIE012026000161,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4343,JEMX012026000362,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4353,JEIN012026000222,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4365,JEIE012026000139,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4371,JEBR012026000275,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4377,JEBR012026000287,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4386,JEIE012026000196,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4414,JECA012026000134,2,CA01,2026-03,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+4414,JECA012026000134,2,CA01,2026-03,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+4431,JEDE012026000158,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4434,JEIE012026000162,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4439,JEDE012026000152,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4441,JEIE012026000181,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4461,JEUS012026000294,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4476,JEBR012026000285,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4477,JEDE012026000166,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4490,JEDE012026000135,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4499,JEMX012026000344,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4520,JEIE012026000184,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4528,JEMX012026000286,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4550,JEIN012026000236,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4554,JEBR012026000285,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4559,JEIN012026000223,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4575,JEIE012026000144,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4582,JEDE012026000146,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4597,JEMX012026000276,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4630,JEIN012026000213,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4647,JEBR012026000265,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4658,JEIN012026000252,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4666,JEIN012026000258,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4667,JEDE012026000130,5,DE01,2026-03,NEGATIVE_SIDE,"Move to opposite side, preserve signed amount"
+4667,JEDE012026000130,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4675,JEUS012026000012,1,US01,2026-01,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+4675,JEUS012026000012,1,US01,2026-01,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+4685,JEMX012026000352,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4690,JEDE012026000130,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4693,JEUS012026000209,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4697,JEIE012026000197,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4729,JEIN012026000225,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4731,JEBR012026000291,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4751,JEIE012026000139,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4754,JECN012026000318,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4756,JEIE012026000135,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4764,JEIN012026000198,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4786,JEMX012026000228,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4804,JEBR012026000228,2,BR01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4817,JEMX012026000356,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4831,JEUS012026000217,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4838,JEIE012026000141,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4840,JEUS012026000205,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4856,JEBR012026000299,1,BR01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4856,JEBR012026000299,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4857,JEIN012026000230,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+4867,JEBR012026000313,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4873,JEBR012026000293,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4884,JEUS012026000292,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4889,JEIE012026000167,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4893,JEBR012026000271,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4905,JEDE012026000183,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4916,JEIN012026000134,2,IN01,2026-03,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+4932,JEBR012026000262,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+4951,JEIE012026000137,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4954,JEDE012026000136,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4962,JEMX012026000226,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4968,JEDE012026000132,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+4991,JEMX012026000342,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+4995,JEDE012026000157,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5000,JEIE012026000190,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5008,JEIE012026000148,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5042,JEDE012026000163,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5047,JEDE012026000168,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5054,JEIE012026000186,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5058,JEIE012026000151,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5064,JEDE012026000154,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5085,JEMX012026000208,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5088,JEBR012026000292,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5092,JEIN012026000203,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5094,JEMX012026000224,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5105,JEIE012026000170,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5107,JEBR012026000285,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5130,JEIE012026000149,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5134,JEIN012026000241,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5138,JEBR012026000300,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5139,JEMX012026000294,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5149,JEBR012026000275,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5150,JEIN012026000243,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5154,JEDE012026000142,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5190,JEDE012026000147,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5218,JEIN012026000217,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5220,JEIE012026000147,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5231,JEIE012026000153,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5232,JEUS012026000390,2,US01,2026-06,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+5240,JEIN012026000205,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5241,JEIN012026000209,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5242,JEIN012026000203,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5248,JEDE012026000165,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5270,JEIN012026000232,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5278,JEIN012026000209,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5280,JEBR012026000267,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5283,JEMX012026000280,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5293,JEIN012026000210,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5310,JEBR012026000285,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5316,JEDE012026000177,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5320,JEIE012026000146,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5327,JEIE012026000160,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5329,JEIN012026000256,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5350,JEBR012026000262,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5363,JEBR012026000281,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5377,JEIE012026000183,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5382,JEDE012026000141,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5410,JEUS012026000339,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5411,JEMX012026000286,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5420,JEUS012026000369,1,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5427,JEIE012026000151,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5429,JEMX012026000290,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5434,JECN012026000028,4,CN01,2026-01,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+5440,JEBR012026000301,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5445,JEIN012026000235,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5453,JEIE012026000158,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5465,JEBR012026000278,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5466,JEUS012026000290,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5467,JEMX012026000334,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5469,JEMX012026000268,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5472,JEBR012026000286,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5474,JEIN012026000251,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5479,JEUS012026000341,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5486,JEMX012026000296,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5488,JEMX012026000204,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5521,JEIN012026000216,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5525,JEIE012026000160,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5541,JEUS012026000305,3,US01,2026-05,NEGATIVE_SIDE,"Move to opposite side, preserve signed amount"
+5568,JEMX012026000268,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5580,JEBR012026000257,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5581,JEBR012026000265,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5620,JECA012026000150,3,CA01,2026-03,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+5623,JEMX012026000338,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5632,JEDE012026000182,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5637,JEMX012026000298,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5640,JEIN012026000263,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5644,JEIN012026000199,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5652,JEDE012026000134,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5653,JEDE012026000156,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5687,JEIN012026000204,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5701,JEMX012026000338,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5702,JEMX012026000216,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5703,JEMX012026000230,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5743,JEIE012026000170,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5744,JEIE012026000135,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5747,JEIE012026000158,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5748,JEGB012026000017,2,GB01,2026-01,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+5764,JEIN012026000238,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5782,JEMX012026000344,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5792,JEIE012026000137,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5810,JEBR012026000287,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5842,JEIN012026000242,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5852,JEIE012026000149,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5863,JEUS012026000280,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5872,JEUS012026000357,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5874,JEBR012026000296,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5875,JEMX012026000348,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5879,JEDE012026000146,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5894,JEUS012026000296,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5900,JEIE012026000164,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5904,JEMX012026000358,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5930,JEUS012026000219,3,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+5948,JEIN012026000224,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+5950,JEBR012026000362,1,BR01,2026-06,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+5967,JEDE012026000153,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5985,JEBR012026000257,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+5988,JEIE012026000147,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+5996,JEIE012026000183,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6001,JEBR012026000294,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6014,JEMX012026000216,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6026,JEUS012026000227,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6029,JEIE012026000192,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6031,JEIN012026000214,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6033,JEIN012026000213,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6053,JEBR012026000306,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6102,JEIN012026000219,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6108,JEUS012026000245,1,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6112,JEBR012026000256,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6128,JEIN012026000252,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6133,JEIE012026000137,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6148,JEIN012026000145,1,IN01,2026-03,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+6159,JEMX012026000288,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6162,JEBR012026000271,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6172,JEMX012026000354,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6177,JEIN012026000207,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6187,JEIN012026000215,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6197,JEUS012026000351,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6198,JEIE012026000137,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6204,JEMX012026000288,5,MX01,2026-05,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+6214,JEIN012026000241,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6215,JEIE012026000159,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6218,JEMX012026000276,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6233,JEBR012026000228,1,BR01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6238,JEIN012026000212,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6242,JEMX012026000350,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6245,JEIE012026000146,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6252,JEIN012026000215,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6256,JEMX012026000358,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6261,JEDE012026000151,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6265,JEMX012026000350,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6285,JEMX012026000210,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6316,JEDE012026000138,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6322,JEBR012026000306,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6344,JEIE012026000165,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6351,JEIN012026000199,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6363,JEMX012026000230,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6372,JEUS012026000270,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6375,JEMX012026000344,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6377,JEDE012026000132,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6398,JEIN012026000232,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6399,JEDE012026000158,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6418,JEMX012026000270,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6427,JEIE012026000151,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6435,JEIE012026000177,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6443,JEIE012026000134,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6445,JEMX012026000226,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6447,JEBR012026000261,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6448,JEUS012026000369,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6457,JEDE012026000148,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6501,JEIE012026000168,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6524,JEBR012026000288,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6544,JEDE012026000152,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6559,JEBR012026000259,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6560,JEUS012026000136,3,US01,2026-03,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+6567,JEIE012026000194,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6568,JEIE012026000147,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6572,JEDE012026000161,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6578,JEIN012026000234,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6585,JEIE012026000154,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6588,JEDE012026000154,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6589,JEIE012026000191,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6598,JEBR012026000288,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6599,JEBR012026000319,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6602,JEDE012026000173,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6625,JEIE012026000165,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6626,JEBR012026000261,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6637,JEIE012026000185,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6648,JEIE012026000347,4,IE01,2026-06,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+6654,JEIN012026000014,2,IN01,2026-01,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+6654,JEIN012026000014,2,IN01,2026-01,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+6657,JEIE012026000181,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6658,JEIE012026000172,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6682,JEBR012026000302,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6695,JEBR012026000264,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6719,JEBR012026000277,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6725,JEDE012026000159,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6739,JEBR012026000368,1,BR01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6741,JEMX012026000212,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6753,JEIE012026000152,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6754,JEUS012026000278,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6765,JEDE012026000145,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6778,JEBR012026000273,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6785,JEBR012026000139,2,BR01,2026-03,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+6785,JEBR012026000139,2,BR01,2026-03,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+6787,JEIN012026000234,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6792,JECN012026000380,1,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6800,JEIN012026000215,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6826,JEUS012026000211,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6851,JEGB012026000258,2,GB01,2026-05,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+6871,JEDE012026000172,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6878,JEBR012026000282,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6894,JEIN012026000199,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6899,JEIN012026000215,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6911,JEBR012026000272,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+6915,JEIE012026000163,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6926,JEDE012026000142,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6929,JEIE012026000188,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6938,JEIN012026000211,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6945,JEMX012026000282,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6957,JEIN012026000220,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6963,JEMX012026000356,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6974,JECN012026000238,1,CN01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6978,JEMX012026000290,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+6981,JEIN012026000229,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+6993,JEDE012026000140,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+6994,JEMX012026000293,2,MX01,2026-05,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+7012,JEBR012026000263,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7016,JEIE012026000155,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7031,JEIN012026000205,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7036,JEBR012026000275,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7049,JEDE012026000156,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7053,JEMX012026000218,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7068,JEIN012026000217,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7074,JEIN012026000230,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7081,JEUS012026000229,3,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7085,JEBR012026000278,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7099,JEIN012026000247,1,IN01,2026-04,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+7099,JEIN012026000247,1,IN01,2026-04,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+7099,JEIN012026000247,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7105,JEMX012026000224,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7116,JECN012026000152,4,CN01,2026-03,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+7124,JEDE012026000146,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7126,JEIN012026000225,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7131,JEDE012026000175,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7132,JEUS012026000302,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7159,JEMX012026000294,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7178,JEMX012026000294,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7187,JEBR012026000277,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7190,JEIN012026000246,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7191,JEIN012026000218,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7193,JEIE012026000159,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7216,JEIN012026000200,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7224,JEBR012026000265,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7226,JEIE012026000161,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7232,JEBR012026000308,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7235,JEDE012026000186,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7249,JEMX012026000293,1,MX01,2026-05,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+7262,JEDE012026000185,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7274,JEIN012026000225,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7278,JEBR012026000267,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7280,JEIE012026000195,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7289,JEIN012026000216,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7295,JEIN012026000251,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7297,JEIE012026000134,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7299,JEBR012026000268,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7306,JEMX012026000278,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7316,JEDE012026000142,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7327,JEUS012026000272,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7365,JEDE012026000150,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7368,JEBR012026000283,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7371,JEBR012026000284,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7389,JEBR012026000313,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7407,JEBR012026000291,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7408,JEUS012026000359,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7426,JEMX012026000222,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7434,JEMX012026000208,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7444,JEIE012026000145,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7446,JEDE012026000148,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7454,JEIN012026000245,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7459,JEIN012026000219,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7461,JEMX012026000352,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7463,JEUS012026000274,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7467,JEBR012026000290,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7478,JEDE012026000171,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7486,JEIE012026000157,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7498,JEIE012026000153,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7500,JEDE012026000144,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7507,JEBR012026000267,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7510,JEMX012026000228,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7515,JEDE012026000167,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7523,JEIE012026000150,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7529,JEBR012026000259,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7534,JEIN012026000207,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7565,JEUS012026000203,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7579,JEDE012026000153,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7580,JECN012026000386,1,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7581,JEBR012026000314,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7615,JEBR012026000276,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7626,JEIN012026000220,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7627,JEBR012026000261,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7631,JEBR012026000297,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7642,JEBR012026000312,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7645,JEIN012026000213,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7666,JECA012026000199,5,CA01,2026-04,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+7672,JEUS012026000219,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7673,JEMX012026000340,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7701,JEIN012026000245,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7729,JEIN012026000260,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7733,JEUS012026000343,2,US01,2026-06,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+7741,JEIE012026000196,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7748,JEUS012026000235,1,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7749,JEIE012026000155,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7770,JEIN012026000212,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7783,JEDE012026000179,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7791,JEIE012026000173,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7794,JEIN012026000228,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7811,JEDE012026000136,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7819,JEMX012026000202,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7820,JEBR012026000293,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7838,JECN012026000317,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7843,JEIN012026000211,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7853,JEIN012026000201,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7874,JEUS012026000300,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7876,JEDE012026000177,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7881,JEIN012026000202,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7882,JEMX012026000220,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7893,JEIE012026000189,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7906,JEMX012026000362,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7907,JEIN012026000207,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7911,JEIE012026000190,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7915,JEBR012026000310,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7919,JEIN012026000219,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7920,JEBR012026000288,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+7926,JEIN012026000201,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7929,JEMX012026000334,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7935,JEIN012026000205,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7938,JEIE012026000182,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7946,JEDE012026000133,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+7949,JECN012026000369,1,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7966,JEIN012026000203,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+7974,JECN012026000367,2,CN01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+7992,JEUS012026000312,1,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8002,JEDE012026000175,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8003,JEDE012026000191,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8006,JEBR012026000358,1,BR01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8009,JEDE012026000133,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8015,JEIN012026000072,4,IN01,2026-02,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+8038,JEDE012026000189,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8042,JEBR012026000260,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8052,JEBR012026000289,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8064,JEBR012026000070,2,BR01,2026-02,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+8080,JEIE012026000157,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8086,JEIN012026000219,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8090,JEMX012026000290,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8094,JEMX012026000228,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8096,JEDE012026000170,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8106,JEMX012026000346,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8140,JEBR012026000264,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8146,JEBR012026000265,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8149,JEIN012026000211,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8159,JEIE012026000187,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8160,JEIN012026000248,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8172,JEBR012026000286,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8174,JEMX012026000348,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8181,JEIE012026000234,3,IE01,2026-04,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+8181,JEIE012026000234,3,IE01,2026-04,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+8182,JECA012026000369,2,CA01,2026-06,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+8183,JEIN012026000200,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8187,JEIN012026000262,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8191,JEIN012026000259,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8203,JEUS012026000229,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8205,JEDE012026000164,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8210,JEIN012026000211,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8234,JEIN012026000218,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8241,JEDE012026000165,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8251,JEDE012026000149,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8254,JEUS012026000345,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8256,JEIN012026000224,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8266,JEUS012026000231,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8278,JEUS012026000235,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8284,JEDE012026000132,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8312,JEIE012026000178,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8315,JEIN012026000243,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8366,JEIN012026000201,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8371,JEIN012026000233,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8389,JEIE012026000139,5,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8391,JEDE012026000162,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8396,JEDE012026000160,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8406,JEMX012026000356,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8420,JEIE012026000174,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8421,JEIN012026000225,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8431,JEIE012026000193,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8435,JEUS012026000085,2,US01,2026-02,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+8439,JEBR012026000277,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8449,JEIE012026000174,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8478,JEBR012026000295,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8487,JEBR012026000279,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8488,JEIE012026000154,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8490,JEIN012026000246,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8495,JEIE012026000150,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8496,JEIN012026000221,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8499,JEIE012026000144,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8518,JEDE012026000146,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8531,JEMX012026000272,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8537,JEDE012026000184,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8541,JEBR012026000316,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8550,JEDE012026000181,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8557,JEIN012026000249,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8574,JEMX012026000202,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8593,JEIE012026000145,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8595,JEIE012026000155,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8598,JEIN012026000217,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8601,JEIE012026000163,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8602,JEDE012026000148,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8607,JEDE012026000188,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8609,JEIE012026000151,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8619,JEMX012026000336,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8649,JEGB012026000086,1,GB01,2026-02,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+8675,JEMX012026000008,4,MX01,2026-01,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+8698,JEIE012026000168,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8703,JEIN012026000223,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8706,JEDE012026000169,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8709,JEIE012026000136,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8737,JEDE012026000171,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8745,JEBR012026000298,1,BR01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8745,JEBR012026000298,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8758,JEIN012026000255,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8764,JEMX012026000274,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8770,JEUS012026000190,2,US01,2026-03,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+8773,JEMX012026000268,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8775,JEDE012026000138,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8785,JEIE012026000135,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8795,JEBR012026000268,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8819,JEDE012026000173,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8828,JEBR012026000273,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8852,JEDE012026000148,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8866,JEUS012026000207,3,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8872,JEIE012026000141,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8873,JEDE012026000168,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8894,JEDE012026000158,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8915,JEDE012026000158,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8921,JEDE012026000136,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8931,JEIE012026000162,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8962,JEDE012026000192,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+8971,JEMX012026000220,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+8973,JEBR012026000277,4,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+8977,JEIN012026000210,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+8999,JEMX012026000340,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9000,JECN012026000309,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9011,JECN012026000300,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9017,JEBR012026000269,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9019,JEMX012026000214,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9031,JEDE012026000134,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9035,JEUS012026000363,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9040,JEMX012026000368,2,MX01,2026-06,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+9045,JEIE012026000152,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9050,JECN012026000400,1,CN01,2026-04,UNMAPPED_ACCOUNT,Keep in trial balance and close counts; disclose outside classified margin
+9050,JECN012026000400,1,CN01,2026-04,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+9053,JECN012026000300,2,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9063,JEMX012026000354,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9086,JEUS012026000351,3,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9092,JEDE012026000187,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9097,JEMX012026000292,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9098,JEUS012026000092,5,US01,2026-02,NEGATIVE_SIDE,"Move to opposite side, preserve signed amount"
+9105,JEMX012026000280,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9107,JEMX012026000214,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9120,JEIE012026000156,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9122,JEBR012026000314,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9127,JEIE012026000145,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9143,JEBR012026000267,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9144,JEDE012026000136,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9157,JEIN012026000230,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9158,JEDE012026000134,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9163,JEMX012026000336,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9164,JEDE012026000180,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9167,JEIE012026000182,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9213,JECN012026000235,1,CN01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9228,JEMX012026000274,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9235,JEBR012026000260,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9240,JEDE012026000131,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9246,JEMX012026000268,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9293,JEIN012026000236,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9295,JEBR012026000033,1,BR01,2026-01,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+9301,JEMX012026000342,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9306,JEDE012026000143,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9352,JEDE012026000150,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9366,JEIN012026000229,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9369,JEGB012026000181,1,GB01,2026-03,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+9383,JEMX012026000270,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9384,JEIE012026000138,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9386,JEBR012026000263,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9391,JEIN012026000235,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9401,JEDE012026000178,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9408,JEIN012026000247,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9415,JEDE012026000037,1,DE01,2026-01,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+9426,JEBR012026000343,2,BR01,2026-06,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+9434,JEMX012026000288,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9459,JEIE012026000140,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9463,JEBR012026000311,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9464,JEDE012026000164,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9471,JEIE012026000198,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9485,JEDE012026000174,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9493,JEMX012026000356,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9494,JEIN012026000242,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9504,JEDE012026000151,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9515,JEMX012026000272,1,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9539,JEMX012026000344,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9564,JEBR012026000257,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9602,JEUS012026000190,1,US01,2026-03,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+9621,JEUS012026000365,3,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9661,JEMX012026000272,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9664,JEIE012026000192,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9679,JEIE012026000179,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9695,JEDE012026000142,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9716,JEDE012026000170,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9721,JEBR012026000290,2,BR01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9721,JEBR012026000290,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9722,JEBR012026000259,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9735,JEDE012026000189,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9741,JEDE012026000191,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9752,JEMX012026000336,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9761,JEIN012026000263,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9766,JEBR012026000265,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9773,JEDE012026000152,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9774,JEIE012026000155,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9778,JEBR012026000304,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9787,JECN012026000314,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9791,JEIE012026000155,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9812,JEIN012026000226,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9824,JEMX012026000350,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9833,JEIN012026000223,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9865,JEMX012026000360,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9870,JEIE012026000136,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9873,JEUS012026000357,3,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9911,JEDE012026000140,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9913,JEMX012026000292,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9921,JEBR012026000271,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9927,JEIE012026000176,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9929,JEBR012026000301,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+9931,JEIE012026000166,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9936,JEMX012026000286,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9956,JEDE012026000137,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+9962,JEMX012026000288,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9965,JEIN012026000165,2,IN01,2026-03,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+9972,JEIN012026000201,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+9986,JEMX012026000342,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+9988,JEDE012026000185,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10018,JEIN012026000237,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10035,JEIE012026000173,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10049,JEIN012026000229,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10054,JEDE012026000157,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10069,JEIE012026000141,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10079,JEIN012026000209,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10088,JEDE012026000139,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10090,JEIN012026000240,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10096,JECN012026000252,1,CN01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10120,JEMX012026000348,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10124,JEBR012026000279,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10154,JEDE012026000160,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10156,JEIE012026000147,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10179,JEBR012026000283,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10183,JEIN012026000239,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10188,JECA012026000369,1,CA01,2026-06,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+10191,JEUS012026000274,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10193,JEMX012026000342,4,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10194,JEDE012026000154,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10197,JECN012026000251,1,CN01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10199,JEIE012026000144,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10203,JEBR012026000266,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10210,JEBR012026000260,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10214,JEIE012026000136,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10215,JEIE012026000171,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10223,JEUS012026000282,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10243,JEMX012026000232,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10248,JEIE012026000161,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10261,JEUS012026000361,2,US01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10266,JEBR012026000259,3,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10271,JEIN012026000254,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10281,JEMX012026000226,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10284,JEUS012026000215,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10293,JEDE012026000147,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10297,JEMX012026000220,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10340,JEUS012026000298,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10342,JEIE012026000193,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10343,JECN012026000243,1,CN01,2026-04,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+10345,JEUS012026000315,1,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10347,JECN012026000243,2,CN01,2026-04,EXACT_DUPLICATE,Exclude extra copy only; retain duplicate and original row IDs
+10367,JEIN012026000207,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10370,JEIE012026000187,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10392,JEIN012026000221,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10417,JECA012026000072,1,CA01,2026-02,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+10418,JEBR012026000258,1,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10421,JECN012026000302,1,CN01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10422,JEIN012026000237,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10429,JEMX012026000346,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10439,JEMX012026000296,2,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10441,JEIE012026000163,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10477,JEIE012026000153,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10491,JEIN012026000257,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10502,JEIN012026000248,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10511,JEDE012026000144,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10517,JEDE012026000152,4,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10520,JEIN012026000203,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10534,JEDE012026000166,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10552,JEDE012026000129,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10556,JEIE012026000142,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10566,JEIE012026000161,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10567,JEMX012026000208,4,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10570,JEIE012026000172,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10578,JEIE012026000175,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10580,JEDE012026000141,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10583,JEUS022026000016,4,US02,2026-01,ACCOUNT_FORMAT,Trim whitespace and integral .0 suffix
+10590,JEBR012026000261,5,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10604,JEDE012026000144,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10606,JEBR012026000320,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10608,JEDE012026000179,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10650,JEBR012026000307,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10655,JEBR012026000303,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+10677,JEMX012026000216,3,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10692,JEIE012026000149,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10697,JEMX012026000364,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10737,JEDE012026000390,1,DE01,2026-04,UNMAPPED_ACCOUNT,Keep in trial balance and close counts; disclose outside classified margin
+10737,JEDE012026000390,1,DE01,2026-04,MISSING_PL_COST_CENTER,Keep amount; segment comes from company master
+10753,JEUS022026000094,4,US02,2026-02,BLANK_CURRENCY,Fill from company master; dictionary defines local-currency amounts
+10763,JEIN012026000227,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10765,JEDE012026000154,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10777,JEUS012026000270,3,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10786,JEMX012026000331,2,MX01,2026-05,POSTING_PERIOD_MISMATCH,Retain dates and report by fiscal_period
+10786,JEMX012026000331,2,MX01,2026-05,ENTRY_BEFORE_POSTING_DATE,Flag chronology; do not fabricate a replacement date
+10791,JEMX012026000276,4,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10796,JEMX012026000358,3,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10799,JEMX012026000338,2,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10801,JEIN012026000244,2,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10842,JEMX012026000346,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10850,JEDE012026000167,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10854,JEIE012026000169,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10859,JEMX012026000292,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10883,JEDE012026000163,2,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10885,JEIN012026000231,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10888,JEIE012026000145,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10899,JEMX012026000358,1,MX01,2026-06,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10917,JEIE012026000178,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10941,JEIN012026000217,4,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+10958,JEDE012026000187,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+10959,JEMX012026000202,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+10982,JEBR012026000305,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+11016,JEMX012026000226,2,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+11048,JEBR012026000257,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+11050,JEBR012026000299,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+11062,JEUS012026000233,2,US01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+11066,JEIE012026000184,1,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+11068,JEIE012026000153,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+11072,JEIE012026000135,4,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+11074,JEBR012026000297,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+11076,JEIN012026000223,5,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+11098,JEBR012026000276,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+11107,JEMX012026000218,1,MX01,2026-04,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+11109,JEIN012026000213,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+11119,JEIN012026000227,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+11141,JEIN012026000202,3,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+11142,JEIE012026000140,2,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+11148,JEIN012026000254,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+11151,JEDE012026000162,3,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+11161,JEDE012026000186,1,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+11165,JEUS012026000276,2,US01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+11175,JEMX012026000282,3,MX01,2026-05,COST_CENTER_OUTSIDE_VALIDITY,"Flag; retain amount; evaluate historical dates, not current active_flag"
+11176,JEDE012026000134,5,DE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario
+11185,JEBR012026000258,2,BR01,2026-05,FX_MISSING,Retain local amount; block full strict USD totals; show separate scenario
+11187,JEIN012026000206,1,IN01,2026-04,FX_SUSPECT_DIRECTION,Retain local amount; block full strict USD totals; show separate scenario
+11225,JEIE012026000137,3,IE01,2026-03,FX_CONFLICT,Retain local amount; block full strict USD totals; show separate scenario

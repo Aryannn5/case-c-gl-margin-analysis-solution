@@ -103,6 +103,8 @@ Additional tables retain issue events, duplicate copies, FX review and issue cou
 
 The run rebuilds target tables in a transaction, uses unique fact indexes and writes stable-order CSVs. It is a small assessment pipeline, not a production accounting consolidation engine. A production deployment would add approved mapping/rate versioning, an ingestion watermark, access control, orchestration, monitoring and integration tests against ERP extracts.
 
+The three FX exception keys and scenario choices are explicit configuration in the Python code for this pinned assessment extract. If Treasury supplies revised source rates, update that reviewed configuration; this implementation is not a general production FX anomaly detector.
+
 ## Source and disclosure
 
 Source: [aniketr201/case-c-gl-margin-analysis](https://github.com/aniketr201/case-c-gl-margin-analysis), commit `a33aede32cab785a23c4d7eaa3e332e181e23c65`. The five CSVs and data dictionary are supplied fictional assessment data. No external live market FX is substituted.

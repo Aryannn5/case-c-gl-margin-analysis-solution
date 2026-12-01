@@ -1,0 +1,49 @@
+currency,fiscal_period,source_rates,status,scenario_rate,scenario_basis
+BRL,2026-01,0.190909,SOURCE_OK,0.190909,Unique source rate
+BRL,2026-02,0.191378,SOURCE_OK,0.191378,Unique source rate
+BRL,2026-03,0.189935,SOURCE_OK,0.189935,Unique source rate
+BRL,2026-04,0.188053,SOURCE_OK,0.188053,Unique source rate
+BRL,2026-05,,MISSING,0.188053,"Prior month carry-forward, illustrative only"
+BRL,2026-06,0.192676,SOURCE_OK,0.192676,Unique source rate
+CAD,2026-01,0.718346,SOURCE_OK,0.718346,Unique source rate
+CAD,2026-02,0.716344,SOURCE_OK,0.716344,Unique source rate
+CAD,2026-03,0.715065,SOURCE_OK,0.715065,Unique source rate
+CAD,2026-04,0.720573,SOURCE_OK,0.720573,Unique source rate
+CAD,2026-05,0.73635,SOURCE_OK,0.73635,Unique source rate
+CAD,2026-06,0.730048,SOURCE_OK,0.730048,Unique source rate
+CNY,2026-01,0.137219,SOURCE_OK,0.137219,Unique source rate
+CNY,2026-02,0.13934,SOURCE_OK,0.13934,Unique source rate
+CNY,2026-03,0.138411,SOURCE_OK,0.138411,Unique source rate
+CNY,2026-04,0.136774,SOURCE_OK,0.136774,Unique source rate
+CNY,2026-05,0.135128,SOURCE_OK,0.135128,Unique source rate
+CNY,2026-06,0.133558,SOURCE_OK,0.133558,Unique source rate
+EUR,2026-01,1.065956,SOURCE_OK,1.065956,Unique source rate
+EUR,2026-02,1.074121,SOURCE_OK,1.074121,Unique source rate
+EUR,2026-03,1.070357; 1.086412,CONFLICT,1.070357,"Lower source candidate, illustrative only"
+EUR,2026-04,1.06635,SOURCE_OK,1.06635,Unique source rate
+EUR,2026-05,1.070238,SOURCE_OK,1.070238,Unique source rate
+EUR,2026-06,1.0668,SOURCE_OK,1.0668,Unique source rate
+GBP,2026-01,1.284403,SOURCE_OK,1.284403,Unique source rate
+GBP,2026-02,1.283085,SOURCE_OK,1.283085,Unique source rate
+GBP,2026-03,1.285563,SOURCE_OK,1.285563,Unique source rate
+GBP,2026-04,1.27609,SOURCE_OK,1.27609,Unique source rate
+GBP,2026-05,1.269908,SOURCE_OK,1.269908,Unique source rate
+GBP,2026-06,1.278263,SOURCE_OK,1.278263,Unique source rate
+INR,2026-01,0.012677,SOURCE_OK,0.012677,Unique source rate
+INR,2026-02,0.013156,SOURCE_OK,0.013156,Unique source rate
+INR,2026-03,0.013412,SOURCE_OK,0.013412,Unique source rate
+INR,2026-04,73.828,SUSPECT_DIRECTION,0.013544996478300916,"Reciprocal hypothesis, requires Treasury approval"
+INR,2026-05,0.013437,SOURCE_OK,0.013437,Unique source rate
+INR,2026-06,0.013597,SOURCE_OK,0.013597,Unique source rate
+MXN,2026-01,0.057374,SOURCE_OK,0.057374,Unique source rate
+MXN,2026-02,0.058304,SOURCE_OK,0.058304,Unique source rate
+MXN,2026-03,0.058888,SOURCE_OK,0.058888,Unique source rate
+MXN,2026-04,0.059692,SOURCE_OK,0.059692,Unique source rate
+MXN,2026-05,0.059057,SOURCE_OK,0.059057,Unique source rate
+MXN,2026-06,0.059542,SOURCE_OK,0.059542,Unique source rate
+USD,2026-01,1,SOURCE_OK,1.0,Unique source rate
+USD,2026-02,1,SOURCE_OK,1.0,Unique source rate
+USD,2026-03,1,SOURCE_OK,1.0,Unique source rate
+USD,2026-04,1,SOURCE_OK,1.0,Unique source rate
+USD,2026-05,1,SOURCE_OK,1.0,Unique source rate
+USD,2026-06,1,SOURCE_OK,1.0,Unique source rate

@@ -1,0 +1,19 @@
+issue,affected_rows,treatment
+ACCOUNT_FORMAT,20,Trim whitespace and integral .0 suffix
+BLANK_CURRENCY,10,Fill from company master; dictionary defines local-currency amounts
+COST_CENTER_OUTSIDE_VALIDITY,299,"Flag; retain amount; evaluate historical dates, not current active_flag"
+ENTRY_BEFORE_POSTING_DATE,14,Flag chronology; do not fabricate a replacement date
+EXACT_DUPLICATE,10,Exclude extra copy only; retain duplicate and original row IDs
+FX_CONFLICT,371,Retain local amount; block full strict USD totals; show separate scenario
+FX_MISSING,188,Retain local amount; block full strict USD totals; show separate scenario
+FX_SUSPECT_DIRECTION,189,Retain local amount; block full strict USD totals; show separate scenario
+MISSING_PL_COST_CENTER,16,Keep amount; segment comes from company master
+NEGATIVE_SIDE,6,"Move to opposite side, preserve signed amount"
+POSTING_PERIOD_MISMATCH,14,Retain dates and report by fiscal_period
+UNMAPPED_ACCOUNT,4,Keep in trial balance and close counts; disclose outside classified margin
+COA_DUPLICATE_KEY,2,31 source rows to 30 accounts; classifications agree after case normalization; preserve source
+COA_FS_LINE_CASE,5,Normalize classification text before joining
+FX_CONFLICTING_KEY,2,EUR March has two rates; neither is certified; strict USD withheld
+FX_MISSING_KEY,1,BRL May absent; strict USD withheld; scenario uses April only
+JOURNAL_LARGE_IMBALANCE,4,Unit is journals; retain entire journal and escalate; no balancing plug
+JOURNAL_ROUNDING,519,Unit is journals; disclose exact nonzero residual <=0.01 local; do not silently force balance
